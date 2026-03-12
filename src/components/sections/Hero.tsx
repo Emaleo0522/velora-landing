@@ -73,8 +73,8 @@ export function Hero() {
           </div>
 
           {/* Image column */}
-          <div className="relative order-1 lg:order-2 h-72 sm:h-96 lg:h-screen lg:max-h-[90vh]">
-            {/* Main hero image */}
+          <div className="relative order-1 lg:order-2 h-64 sm:h-80 md:h-96 lg:h-screen lg:max-h-[90vh]">
+            {/* Main hero image — visible on all breakpoints */}
             <div className="relative w-full h-full rounded-2xl lg:rounded-none overflow-hidden">
               <Image
                 src="/images/hero.png"
@@ -88,10 +88,10 @@ export function Hero() {
               <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-white/10 lg:bg-gradient-to-r lg:from-white/5 lg:to-transparent" />
             </div>
 
-            {/* Floating accent badge */}
-            <div className="absolute bottom-6 left-6 bg-white/95 backdrop-blur-sm rounded-xl px-5 py-3 shadow-lg hidden sm:block">
-              <p className="text-xs font-semibold uppercase tracking-widest text-[--color-accent]">Envio gratis</p>
-              <p className="text-sm font-medium text-[--color-text-primary]">En compras +$50.000</p>
+            {/* Floating accent badge — visible on all sizes */}
+            <div className="absolute bottom-4 left-4 sm:bottom-6 sm:left-6 bg-white/95 backdrop-blur-sm rounded-xl px-4 py-2.5 sm:px-5 sm:py-3 shadow-lg">
+              <p className="text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-[--color-accent]">Envio gratis</p>
+              <p className="text-xs sm:text-sm font-medium text-[--color-text-primary]">En compras +$50.000</p>
             </div>
           </div>
         </div>

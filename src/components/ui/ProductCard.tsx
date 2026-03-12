@@ -4,10 +4,10 @@ import Image from 'next/image';
 import { useState } from 'react';
 import { ShoppingBag, Check } from 'lucide-react';
 import { Product } from '@/types';
+import { useCartStore } from '@/lib/store/cart';
 
 interface ProductCardProps {
   product: Product;
-  onAddToCart?: (product: Product) => void;
 }
 
 const BADGE_STYLES: Record<NonNullable<Product['badge']>, string> = {
@@ -24,14 +24,18 @@ function formatPrice(price: number): string {
   }).format(price);
 }
 
-export function ProductCard({ product, onAddToCart }: ProductCardProps) {
+export function ProductCard({ product }: ProductCardProps) {
   const { name, price, originalPrice, image, badge, category } = product;
   const [added, setAdded] = useState(false);
+  const { addItem, openCart } = useCartStore();
 
   function handleAddToCart() {
-    onAddToCart?.(product);
+    addItem(product);
     setAdded(true);
-    setTimeout(() => setAdded(false), 2000);
+    setTimeout(() => {
+      setAdded(false);
+      openCart();
+    }, 600);
   }
 
   return (

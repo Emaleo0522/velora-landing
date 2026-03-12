@@ -26,7 +26,7 @@ const NAV_LINKS = [
   { label: 'Inicio', href: '/' },
   { label: 'Categorías', href: '#categorias' },
   { label: 'Productos', href: '#productos' },
-  { label: 'Sobre Nosotras', href: '#nosotras' },
+  { label: 'Sobre Nosotras', href: '/nosotras' },
 ];
 
 const CATEGORY_LINKS = [
@@ -111,20 +111,20 @@ export function Footer() {
             <ul className="space-y-2.5 text-sm text-gray-400" role="list">
               <li>
                 <a
-                  href="mailto:hola@velora.com"
+                  href="mailto:contacto@velora.com.ar"
                   className="hover:text-white transition-colors duration-200 focus-visible:outline-none focus-visible:underline"
                 >
-                  hola@velora.com
+                  contacto@velora.com.ar
                 </a>
               </li>
               <li>
                 <a
-                  href="https://wa.me/541100000000"
+                  href="https://wa.me/5491155678900"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-white transition-colors duration-200 focus-visible:outline-none focus-visible:underline"
                 >
-                  WhatsApp: +54 11 0000-0000
+                  WhatsApp: +54 9 11 5567-8900
                 </a>
               </li>
               <li className="text-gray-500">Lunes a Viernes, 9 a 18 hs.</li>
@@ -136,12 +136,12 @@ export function Footer() {
         <div className="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-500">
           <p>&copy; {CURRENT_YEAR} Velora. Todos los derechos reservados.</p>
           <div className="flex items-center gap-4">
-            <Link href="/privacidad" className="hover:text-gray-300 transition-colors duration-200">
+            <span className="text-gray-600 cursor-default" title="Proximamente">
               Privacidad
-            </Link>
-            <Link href="/terminos" className="hover:text-gray-300 transition-colors duration-200">
+            </span>
+            <span className="text-gray-600 cursor-default" title="Proximamente">
               Terminos
-            </Link>
+            </span>
           </div>
         </div>
       </div>

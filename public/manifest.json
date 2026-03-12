@@ -1,0 +1,22 @@
+{
+  "name": "Velora — Moda Femenina Premium",
+  "short_name": "Velora",
+  "description": "Tienda online de moda femenina premium. Ropa, zapatos y zapatillas de alta calidad con diseño atemporal.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAFAF8",
+  "theme_color": "#9B8FFF",
+  "lang": "es-AR",
+  "icons": [
+    {
+      "src": "/logo/velora-logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo/velora-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
