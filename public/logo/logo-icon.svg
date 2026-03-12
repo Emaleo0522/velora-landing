@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <!-- Square icon: diamond + V initial — for favicon, avatar, app icon -->
+
+  <!-- Outer thin square frame -->
+  <rect x="8" y="8" width="104" height="104" fill="none" stroke="#9B8FFF" stroke-width="0.7" opacity="0.3"/>
+
+  <!-- Large diamond -->
+  <polygon points="60,18 98,60 60,102 22,60"
+    fill="none"
+    stroke="#9B8FFF"
+    stroke-width="1.4"/>
+
+  <!-- Inner diamond (nested, smaller) -->
+  <polygon points="60,34 84,60 60,86 36,60"
+    fill="none"
+    stroke="#9B8FFF"
+    stroke-width="0.7"
+    opacity="0.45"/>
+
+  <!-- V initial at center -->
+  <text
+    x="60"
+    y="68"
+    text-anchor="middle"
+    font-family="'Cormorant Garamond', 'Didot', 'Bodoni MT', 'Times New Roman', serif"
+    font-weight="300"
+    font-size="34"
+    letter-spacing="1"
+    fill="#9B8FFF">V</text>
+</svg>

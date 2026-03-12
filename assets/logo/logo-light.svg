@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 160" width="480" height="160">
+  <!-- Variant for light backgrounds: accent lilac, text dark navy — canonical brand colors -->
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&amp;display=swap');
+    </style>
+  </defs>
+
+  <!-- Light background fill (optional, white) -->
+  <rect width="480" height="160" fill="#FFFFFF"/>
+
+  <!-- Diamond accent -->
+  <g transform="translate(240, 28)">
+    <line x1="-72" y1="0" x2="-18" y2="0" stroke="#9B8FFF" stroke-width="0.8" stroke-linecap="round"/>
+    <polygon points="0,-7 7,0 0,7 -7,0" fill="none" stroke="#9B8FFF" stroke-width="0.9"/>
+    <line x1="18" y1="0" x2="72" y2="0" stroke="#9B8FFF" stroke-width="0.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Brand name: dark navy on white -->
+  <text
+    x="240"
+    y="102"
+    text-anchor="middle"
+    font-family="'Cormorant Garamond', 'Didot', 'Bodoni MT', 'Big Caslon', 'Times New Roman', serif"
+    font-weight="300"
+    font-size="68"
+    letter-spacing="18"
+    fill="#1A1A2E">VELORA</text>
+
+  <!-- Baseline rule in lilac accent -->
+  <line x1="80" y1="114" x2="400" y2="114" stroke="#9B8FFF" stroke-width="0.6" opacity="0.5"/>
+
+  <!-- Tagline in secondary text -->
+  <text
+    x="240"
+    y="138"
+    text-anchor="middle"
+    font-family="'Cormorant Garamond', 'Didot', 'Georgia', serif"
+    font-weight="300"
+    font-size="13"
+    letter-spacing="6"
+    fill="#6B7280"
+    opacity="0.9">VISTE QUIEN ERES</text>
+</svg>

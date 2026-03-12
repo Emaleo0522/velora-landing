@@ -1,0 +1,97 @@
+{
+  "project": "velora-landing",
+  "version": 1,
+  "created_at": "2026-03-11",
+  "brand": {
+    "name": "Velora",
+    "tagline": "Viste quien eres.",
+    "description": "Velora es una tienda de moda femenina premium que ofrece ropa, zapatos y zapatillas para la mujer moderna y urbana. Cada pieza es una declaración de estilo: sofisticada, accesible y auténtica.",
+    "personality": [
+      "sofisticada",
+      "moderna",
+      "empoderada",
+      "accesible",
+      "femenina"
+    ],
+    "tone": "cercano, aspiracional, empoderador — como una amiga con mucho estilo que te dice la verdad con elegancia"
+  },
+  "colors": {
+    "primary": "#FFFFFF",
+    "secondary": "#F8F9FA",
+    "accent": "#9B8FFF",
+    "accent_secondary": "#C4BEFF",
+    "text_primary": "#1A1A2E",
+    "text_secondary": "#6B7280",
+    "border": "#E5E7EB"
+  },
+  "typography": {
+    "heading_font": "Playfair Display",
+    "body_font": "Inter",
+    "accent_font": "Cormorant Garamond",
+    "heading_weights": ["600", "700", "800"],
+    "body_weights": ["400", "500"],
+    "heading_font_url": "https://fonts.google.com/specimen/Playfair+Display",
+    "body_font_url": "https://fonts.google.com/specimen/Inter",
+    "accent_font_url": "https://fonts.google.com/specimen/Cormorant+Garamond"
+  },
+  "logo": {
+    "concept": "Logotipo tipográfico minimalista: el nombre VELORA en letras serif finas con un detalle geométrico sutil — una línea diagonal o un pequeño rombo — que evoca movimiento y feminidad sin ser decorativo en exceso",
+    "style": "minimalista, serif premium, línea fina, lila sobre blanco",
+    "prompt_en": "minimal luxury fashion brand logo, typographic design, the word VELORA in elegant thin serif font, subtle geometric accent detail, small diamond or diagonal stroke, lilac purple #9B8FFF color on pure white background, high-end fashion aesthetic, clean vector style, no shadows, no gradients, square format, professional editorial look",
+    "colors": ["#9B8FFF", "#1A1A2E"],
+    "background": "white"
+  },
+  "hero_image": {
+    "concept": "Mujer joven urbana en entorno minimalista — pared blanca o arquitectura limpia — vestida con ropa Velora de temporada, actitud natural y segura, iluminación suave de estudio editorial",
+    "style": "fotografía editorial de moda, luz natural difusa, paleta clara y limpia, composición centrada con espacio en blanco generoso",
+    "prompt_en": "editorial fashion photography, young modern woman 25-30 years old, wearing minimalist chic outfit, white and lilac tones, clean white architectural background, soft natural studio lighting, full body shot with generous negative space, high-end magazine style, sharp focus, airy and bright atmosphere, urban sophisticated mood, no text, no watermark",
+    "mood": "aspiracional, luminoso, moderno — transmite confianza sin esfuerzo",
+    "composition": "encuadre vertical 9:16 para hero mobile o 16:9 para desktop, sujeto centrado-izquierda con espacio blanco a la derecha para copy superpuesto"
+  },
+  "design_system": {
+    "border_radius": "12px",
+    "border_radius_pill": "9999px",
+    "shadow_sm": "0 1px 3px rgba(0,0,0,0.08)",
+    "shadow_md": "0 4px 16px rgba(0,0,0,0.10)",
+    "shadow_lg": "0 12px 40px rgba(155,143,255,0.15)",
+    "spacing_unit": "8px",
+    "max_width": "1280px",
+    "grid_columns": 12,
+    "transition_base": "all 0.2s ease",
+    "cta_primary_bg": "#9B8FFF",
+    "cta_primary_text": "#FFFFFF",
+    "cta_hover_bg": "#7B6FDF"
+  },
+  "identity": {
+    "name": "Velora",
+    "slogan": "Viste quien eres.",
+    "tone": "cercano, aspiracional, empoderador",
+    "personality": ["sofisticada", "moderna", "empoderada", "accesible", "femenina"],
+    "target": "Mujeres 17-45 años, urbanas, modernas, que valoran el estilo sin sacrificar comodidad ni autenticidad"
+  },
+  "prompt_ingredients": {
+    "style_tags": ["minimalist", "premium fashion", "editorial", "clean white", "lilac accent", "modern feminine", "luxury", "urban chic"],
+    "photo_style": "editorial fashion photography, soft natural light, white and neutral backgrounds, airy bright atmosphere, high-end magazine aesthetic",
+    "logo_style": "minimal typographic logo, thin serif font, geometric accent, lilac on white, luxury fashion brand identity",
+    "avoid_global": "watermark, text overlay, logo, UI elements, borders, frame, cartoon, 3D render, oversaturated colors, busy backgrounds, vintage filters, grunge texture"
+  },
+  "asset_specs": {
+    "logo": {
+      "width": 800,
+      "height": 800,
+      "bg": "transparent",
+      "formats": ["SVG", "PNG"]
+    },
+    "hero": {
+      "width": 1920,
+      "height": 1080,
+      "format": "PNG",
+      "variants": ["desktop_1920x1080", "mobile_768x1024"]
+    },
+    "thumbnail": {
+      "width": 400,
+      "height": 400,
+      "format": "PNG"
+    }
+  }
+}
