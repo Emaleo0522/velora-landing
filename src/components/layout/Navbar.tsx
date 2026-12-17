@@ -7,7 +7,7 @@ import { useCartStore } from '@/lib/store/cart';
 
 const NAV_LINKS = [
   { label: 'Inicio', href: '/' },
-  { label: 'Categorias', href: '#categorias' },
+  { label: 'Categorías', href: '#categorias' },
   { label: 'Productos', href: '#productos' },
   { label: 'Sobre Nosotras', href: '/nosotras' },
 ];
@@ -41,7 +41,7 @@ export function Navbar() {
     >
       <nav
         className="container-max flex items-center justify-between h-16 md:h-20"
-        aria-label="Navegacion principal"
+        aria-label="Navegación principal"
       >
         {/* Logo */}
         <Link
@@ -85,7 +85,7 @@ export function Navbar() {
             href="#productos"
             className="inline-flex items-center gap-2 bg-accent hover:bg-accent-hover text-white px-5 py-2.5 rounded-lg text-sm font-medium transition-colors duration-200 min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2"
           >
-            Ver Coleccion
+            Ver Colección
           </Link>
         </div>
 
@@ -145,7 +145,7 @@ export function Navbar() {
               className="flex items-center justify-center gap-2 bg-accent hover:bg-accent-hover text-white px-5 py-3 rounded-lg text-sm font-medium transition-colors duration-200 w-full"
               onClick={() => setIsMenuOpen(false)}
             >
-              Ver Coleccion
+              Ver Colección
             </Link>
           </li>
         </ul>

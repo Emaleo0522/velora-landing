@@ -14,7 +14,7 @@ export function Hero() {
           <div className="flex flex-col justify-center gap-8 lg:pr-12 order-2 lg:order-1 pb-8 lg:pb-0">
             {/* Eyebrow */}
             <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[--color-accent]">
-              Nueva Coleccion 2026
+              Nueva Colección 2026
             </p>
 
             {/* Headline */}
@@ -28,13 +28,13 @@ export function Hero() {
 
             {/* Tagline */}
             <p className="text-xl sm:text-2xl font-light text-[--color-text-secondary] italic tracking-wide">
-              Viste quien eres.
+              Viste quién eres.
             </p>
 
             {/* Body copy */}
             <p className="text-base text-[--color-text-secondary] leading-relaxed max-w-md">
               Prendas atemporales y de alta calidad pensadas para la mujer moderna.
-              Desde ropa esencial hasta calzado de diseno, todo en un solo lugar.
+              Desde ropa esencial hasta calzado de diseño, todo en un solo lugar.
             </p>
 
             {/* CTAs */}
@@ -43,7 +43,7 @@ export function Hero() {
                 href="#productos"
                 className="inline-flex items-center justify-center gap-2 bg-[--color-accent] hover:bg-[--color-accent-hover] text-white px-8 py-4 rounded-lg text-sm font-semibold tracking-wide transition-all duration-300 min-h-[52px] shadow-sm hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[--color-accent] focus-visible:ring-offset-2"
               >
-                Explorar coleccion
+                Explorar colección
               </Link>
               <Link
                 href="#categorias"
@@ -78,7 +78,7 @@ export function Hero() {
             <div className="relative w-full h-full rounded-2xl lg:rounded-none overflow-hidden">
               <Image
                 src="/images/hero.png"
-                alt="Modelo vistiendo la nueva coleccion Velora — ropa femenina premium"
+                alt="Modelo vistiendo la nueva colección Velora — ropa femenina premium"
                 fill
                 priority
                 sizes="(max-width: 1024px) 100vw, 50vw"
@@ -90,7 +90,7 @@ export function Hero() {
 
             {/* Floating accent badge — visible on all sizes */}
             <div className="absolute bottom-4 left-4 sm:bottom-6 sm:left-6 bg-white/95 backdrop-blur-sm rounded-xl px-4 py-2.5 sm:px-5 sm:py-3 shadow-lg">
-              <p className="text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-[--color-accent]">Envio gratis</p>
+              <p className="text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-[--color-accent]">Envío gratis</p>
               <p className="text-xs sm:text-sm font-medium text-[--color-text-primary]">En compras +$50.000</p>
             </div>
           </div>

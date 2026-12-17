@@ -20,7 +20,7 @@ export const products: Product[] = [
   },
   {
     id: 'p3',
-    name: 'Pantalon Wide Leg Negro',
+    name: 'Pantalón Wide Leg Negro',
     price: 62900,
     image: 'https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=400&h=500&fit=crop',
     badge: 'Popular',
@@ -30,14 +30,14 @@ export const products: Product[] = [
     id: 'p4',
     name: 'Camisa Lino Blanca',
     price: 49900,
-    image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=500&fit=crop',
+    image: 'https://images.unsplash.com/photo-1752825609278-f9696bc9d7bd?w=400&h=500&fit=crop',
     category: 'ropa',
   },
   {
     id: 'p5',
-    name: 'Mule Tacon Kitten Beige',
+    name: 'Mule Tacón Kitten Beige',
     price: 79900,
-    image: 'https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?w=400&h=500&fit=crop',
+    image: 'https://images.unsplash.com/photo-1718365837137-13cbd931068a?w=400&h=500&fit=crop',
     badge: 'Nuevo',
     category: 'zapatos',
   },
@@ -46,7 +46,7 @@ export const products: Product[] = [
     name: 'Sandalia Tiras Nude',
     price: 59900,
     originalPrice: 72900,
-    image: 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&h=500&fit=crop',
+    image: 'https://images.unsplash.com/photo-1677922336239-d6978d0d2af2?w=400&h=500&fit=crop',
     badge: 'Sale',
     category: 'zapatos',
   },
@@ -74,7 +74,7 @@ export const testimonials: Testimonial[] = [
     name: 'Sofia Ramirez',
     avatar: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop',
     rating: 5,
-    text: 'La calidad de las prendas es increible. Recibi mi pedido en 2 dias y cada pieza supero mis expectativas. El blazer oversize es exactamente lo que buscaba.',
+    text: 'La calidad de las prendas es increíble. Recibí mi pedido en 2 días y cada pieza superó mis expectativas. El blazer oversize es exactamente lo que buscaba.',
     location: 'Buenos Aires, AR',
   },
   {
@@ -82,7 +82,7 @@ export const testimonials: Testimonial[] = [
     name: 'Valentina Torres',
     avatar: 'https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=100&h=100&fit=crop',
     rating: 5,
-    text: 'Finalmente una marca que entiende el estilo minimalista y elegante. Compre tres prendas y todas son perfectas. Definitivamente volvere a comprar.',
+    text: 'Finalmente una marca que entiende el estilo minimalista y elegante. Compré tres prendas y todas son perfectas. Definitivamente volveré a comprar.',
     location: 'Montevideo, UY',
   },
   {
@@ -90,7 +90,7 @@ export const testimonials: Testimonial[] = [
     name: 'Isabella Moreno',
     avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&h=100&fit=crop',
     rating: 5,
-    text: 'El vestido midi satinado es una obra de arte. Las telas son de primera y el corte favorece muchisimo. El servicio al cliente tambien es excelente.',
+    text: 'El vestido midi satinado es una obra de arte. Las telas son de primera y el corte favorece muchísimo. El servicio al cliente también es excelente.',
     location: 'Santiago, CL',
   },
 ];
@@ -99,22 +99,22 @@ export const categories: Category[] = [
   {
     id: 'c1',
     name: 'Ropa',
-    description: 'Prendas esenciales y atemporales para cada ocasion',
+    description: 'Prendas esenciales y atemporales para cada ocasión',
     image: 'https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&h=400&fit=crop',
     href: '/coleccion/ropa',
   },
   {
     id: 'c2',
     name: 'Zapatos',
-    description: 'Calzado de diseno con materiales de primera calidad',
+    description: 'Calzado de diseño con materiales de primera calidad',
     image: 'https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600&h=400&fit=crop',
     href: '/coleccion/zapatos',
   },
   {
     id: 'c3',
     name: 'Zapatillas',
-    description: 'Estilo casual y urbano para el dia a dia',
-    image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=400&fit=crop',
+    description: 'Estilo casual y urbano para el día a día',
+    image: 'https://images.unsplash.com/photo-1603808033192-082d6919d3e1?w=600&h=400&fit=crop',
     href: '/coleccion/zapatillas',
   },
 ];
@@ -122,13 +122,13 @@ export const categories: Category[] = [
 export const features: Feature[] = [
   {
     icon: '✦',
-    title: 'Envio gratis',
-    description: 'En todas las compras mayores a $50.000. Entrega en 24 a 48 horas habiles.',
+    title: 'Envío gratis',
+    description: 'En todas las compras mayores a $50.000. Entrega en 24 a 48 horas hábiles.',
   },
   {
     icon: '◈',
     title: 'Cambios sin costo',
-    description: 'Hasta 30 dias despues de la compra. Sin preguntas, sin complicaciones.',
+    description: 'Hasta 30 días después de la compra. Sin preguntas, sin complicaciones.',
   },
   {
     icon: '◇',

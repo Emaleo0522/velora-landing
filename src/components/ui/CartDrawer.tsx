@@ -102,10 +102,10 @@ export function CartDrawer() {
               </div>
               <div>
                 <p className="font-medium text-[--color-text-primary] mb-1">
-                  Tu carrito esta vacio
+                  Tu carrito está vacío
                 </p>
                 <p className="text-sm text-[--color-text-secondary]">
-                  Explora nuestra coleccion y agrega tus favoritos.
+                  Explora nuestra colección y agrega tus favoritos.
                 </p>
               </div>
               <button
@@ -193,11 +193,11 @@ export function CartDrawer() {
             {/* Free shipping indicator */}
             {total >= 50000 ? (
               <p className="text-xs text-green-600 font-medium text-center bg-green-50 rounded-lg py-2">
-                Envio gratis incluido
+                Envío gratis incluido
               </p>
             ) : (
               <p className="text-xs text-[--color-text-secondary] text-center">
-                Faltan {formatPrice(50000 - total)} para envio gratis
+                Faltan {formatPrice(50000 - total)} para envío gratis
               </p>
             )}
 

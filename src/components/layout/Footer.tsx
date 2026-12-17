@@ -46,7 +46,7 @@ export function Footer() {
           <div className="space-y-4">
             <p className="font-playfair text-2xl font-bold tracking-wide">Velora</p>
             <p className="text-sm text-gray-400 leading-relaxed">
-              Moda femenina premium con prendas atemporales y de alta calidad para cada ocasion.
+              Moda femenina premium con prendas atemporales y de alta calidad para cada ocasión.
             </p>
             {/* Social icons */}
             <div className="flex items-center gap-3 pt-2">
@@ -65,10 +65,10 @@ export function Footer() {
             </div>
           </div>
 
-          {/* Column 2 — Navegacion */}
+          {/* Column 2 — Navegación */}
           <div className="space-y-4">
             <h3 className="text-sm font-semibold uppercase tracking-widest text-gray-300">
-              Navegacion
+              Navegación
             </h3>
             <ul className="space-y-2.5" role="list">
               {NAV_LINKS.map(({ label, href }) => (
@@ -87,7 +87,7 @@ export function Footer() {
           {/* Column 3 — Categorias */}
           <div className="space-y-4">
             <h3 className="text-sm font-semibold uppercase tracking-widest text-gray-300">
-              Categorias
+              Categorías
             </h3>
             <ul className="space-y-2.5" role="list">
               {CATEGORY_LINKS.map(({ label, href }) => (
@@ -136,11 +136,11 @@ export function Footer() {
         <div className="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-500">
           <p>&copy; {CURRENT_YEAR} Velora. Todos los derechos reservados.</p>
           <div className="flex items-center gap-4">
-            <span className="text-gray-600 cursor-default" title="Proximamente">
+            <span className="text-gray-600 cursor-default" title="Próximamente">
               Privacidad
             </span>
-            <span className="text-gray-600 cursor-default" title="Proximamente">
-              Terminos
+            <span className="text-gray-600 cursor-default" title="Próximamente">
+              Términos
             </span>
           </div>
         </div>

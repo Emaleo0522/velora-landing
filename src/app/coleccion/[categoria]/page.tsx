@@ -16,23 +16,23 @@ const CATEGORY_SEO: Record<
   ropa: {
     title: 'Ropa Femenina Premium',
     description:
-      'Blazers, vestidos, pantalones y camisas de alta calidad. Prendas atemporales con envio gratis en compras mayores a $50.000.',
+      'Blazers, vestidos, pantalones y camisas de alta calidad. Prendas atemporales con envío gratis en compras mayores a $50.000.',
     ogDescription:
-      'Prendas esenciales y atemporales para cada ocasion. Blazers, vestidos, pantalones y camisas de alta calidad.',
+      'Prendas esenciales y atemporales para cada ocasión. Blazers, vestidos, pantalones y camisas de alta calidad.',
   },
   zapatos: {
     title: 'Zapatos de Diseño',
     description:
-      'Mules, sandalias y calzado femenino de primera calidad. Diseño atemporal con envio gratis en compras mayores a $50.000.',
+      'Mules, sandalias y calzado femenino de primera calidad. Diseño atemporal con envío gratis en compras mayores a $50.000.',
     ogDescription:
-      'Calzado de diseño con materiales de primera calidad. Mules, sandalias y mas para completar tu look.',
+      'Calzado de diseño con materiales de primera calidad. Mules, sandalias y más para completar tu look.',
   },
   zapatillas: {
     title: 'Zapatillas Mujer',
     description:
-      'Sneakers y zapatillas casuales urbanas de diseño. Comodidad y estilo con envio gratis en compras mayores a $50.000.',
+      'Sneakers y zapatillas casuales urbanas de diseño. Comodidad y estilo con envío gratis en compras mayores a $50.000.',
     ogDescription:
-      'Estilo casual y urbano para el dia a dia. Sneakers y zapatillas que combinan comodidad con diseño.',
+      'Estilo casual y urbano para el día a día. Sneakers y zapatillas que combinan comodidad con diseño.',
   },
 };
 
@@ -49,7 +49,7 @@ export async function generateMetadata({
 
   if (!VALID_CATEGORIES.includes(categoria as ValidCategory)) {
     return {
-      title: 'Categoria no encontrada',
+      title: 'Categoría no encontrada',
       robots: { index: false, follow: false },
     };
   }
@@ -117,7 +117,7 @@ export default async function ColeccionPage({
             {
               '@type': 'ListItem',
               position: 2,
-              name: 'Coleccion',
+              name: 'Colección',
               item: `${baseUrl}/#categorias`,
             },
             {

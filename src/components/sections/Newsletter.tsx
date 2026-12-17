@@ -30,7 +30,7 @@ export function Newsletter() {
 
         {/* Privacy note */}
         <p className="mt-5 text-xs text-white/60">
-          Sin spam. Podes cancelar tu suscripcion cuando quieras.
+          Sin spam. Podés cancelar tu suscripción cuando quieras.
         </p>
       </div>
     </section>

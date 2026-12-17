@@ -5,7 +5,7 @@ const newsletterSchema = z.object({
   email: z
     .string()
     .min(1, 'El email es requerido.')
-    .email('El formato de email no es valido.')
+    .email('El formato de email no es válido.')
     .max(254, 'El email es demasiado largo.')
     .transform((val) => val.toLowerCase().trim()),
 });
@@ -17,7 +17,7 @@ export async function POST(request: NextRequest) {
     body = await request.json();
   } catch {
     return NextResponse.json(
-      { error: 'Cuerpo de la solicitud invalido.' },
+      { error: 'Cuerpo de la solicitud inválido.' },
       { status: 400 }
     );
   }
@@ -25,7 +25,7 @@ export async function POST(request: NextRequest) {
   const parsed = newsletterSchema.safeParse(body);
 
   if (!parsed.success) {
-    const firstError = parsed.error.issues[0]?.message ?? 'Email invalido.';
+    const firstError = parsed.error.issues[0]?.message ?? 'Email inválido.';
     return NextResponse.json({ error: firstError }, { status: 422 });
   }
 
@@ -37,7 +37,7 @@ export async function POST(request: NextRequest) {
   void email; // suppress unused warning until integration is wired
 
   return NextResponse.json(
-    { success: true, message: 'Suscripcion exitosa.' },
+    { success: true, message: 'Suscripción exitosa.' },
     { status: 200 }
   );
 }

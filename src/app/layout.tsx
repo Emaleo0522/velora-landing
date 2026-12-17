@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     template: '%s | Velora',
   },
   description:
-    'Descubri la coleccion de Velora: ropa, zapatos y zapatillas femeninas de alta calidad con envio gratis y cambios sin costo.',
+    'Descubrí la colección de Velora: ropa, zapatos y zapatillas femeninas de alta calidad con envío gratis y cambios sin costo.',
   keywords: [
     'moda femenina',
     'ropa premium',
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Velora | Moda Femenina Premium',
     description:
-      'Prendas atemporales y de alta calidad para cada ocasion. Envio gratis en compras mayores a $50.000.',
+      'Prendas atemporales y de alta calidad para cada ocasión. Envío gratis en compras mayores a $50.000.',
     url: baseUrl,
     siteName: 'Velora',
     locale: 'es_AR',
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Velora | Moda Femenina Premium',
     description:
-      'Prendas atemporales y de alta calidad para cada ocasion. Envio gratis en compras mayores a $50.000.',
+      'Prendas atemporales y de alta calidad para cada ocasión. Envío gratis en compras mayores a $50.000.',
     images: [
       `${baseUrl}/api/og?title=${encodeURIComponent('Velora')}&description=${encodeURIComponent('Moda Femenina Premium — Ropa, zapatos y zapatillas de alta calidad')}`,
     ],
@@ -160,7 +160,7 @@ export default function RootLayout({
                   bestRating: '5',
                 },
                 reviewBody:
-                  'La calidad de las prendas es increible. Recibi mi pedido en 2 dias y cada pieza supero mis expectativas.',
+                  'La calidad de las prendas es increíble. Recibí mi pedido en 2 días y cada pieza superó mis expectativas.',
               },
               {
                 '@type': 'Review',
@@ -171,7 +171,7 @@ export default function RootLayout({
                   bestRating: '5',
                 },
                 reviewBody:
-                  'Finalmente una marca que entiende el estilo minimalista y elegante. Compre tres prendas y todas son perfectas.',
+                  'Finalmente una marca que entiende el estilo minimalista y elegante. Compré tres prendas y todas son perfectas.',
               },
               {
                 '@type': 'Review',
@@ -182,7 +182,7 @@ export default function RootLayout({
                   bestRating: '5',
                 },
                 reviewBody:
-                  'El vestido midi satinado es una obra de arte. Las telas son de primera y el corte favorece muchisimo.',
+                  'El vestido midi satinado es una obra de arte. Las telas son de primera y el corte favorece muchísimo.',
               },
             ],
           }}
@@ -194,7 +194,7 @@ export default function RootLayout({
             name: 'Velora',
             url: baseUrl,
             description:
-              'Tienda online de moda femenina premium. Ropa, zapatos y zapatillas con envio gratis y cambios sin costo.',
+              'Tienda online de moda femenina premium. Ropa, zapatos y zapatillas con envío gratis y cambios sin costo.',
             inLanguage: 'es-AR',
           }}
         />

@@ -1,30 +1,30 @@
 # Velora — Moda Femenina Premium
 
-> Velora es una marca argentina de moda femenina premium fundada en Buenos Aires en 2024. Ofrece ropa, zapatos y zapatillas de alta calidad con diseño atemporal, produccion responsable y comercio justo.
+> Velora es una marca argentina de moda femenina premium fundada en Buenos Aires en 2024. Ofrece ropa, zapatos y zapatillas de alta calidad con diseño atemporal, producción responsable y comercio justo.
 
 ## Nuestra Historia
-Velora nacio con una idea simple: crear prendas que las mujeres quieran usar una y otra vez. No persigue tendencias pasajeras — diseña piezas atemporales con materiales de primera calidad. Cada coleccion se desarrolla en colaboracion con talleres locales, priorizando la produccion responsable y el comercio justo.
+Velora nació con una idea simple: crear prendas que las mujeres quieran usar una y otra vez. No persigue tendencias pasajeras — diseña piezas atemporales con materiales de primera calidad. Cada colección se desarrolla en colaboración con talleres locales, priorizando la producción responsable y el comercio justo.
 
 ## Valores
 - **Calidad ante todo**: Cada prenda pasa por un riguroso control de calidad. Materiales nobles que resisten el paso del tiempo.
-- **Moda consciente**: Trabajo con talleres locales bajo condiciones justas. Produccion en lotes reducidos para minimizar desperdicio textil.
-- **Diseño atemporal**: Colecciones pensadas para durar temporadas, con piezas versatiles que se combinan entre si.
-- **Experiencia sin fricciones**: Desde la navegacion hasta la entrega, cada paso pensado para ser simple, rapido y agradable.
+- **Moda consciente**: Trabajo con talleres locales bajo condiciones justas. Producción en lotes reducidos para minimizar desperdicio textil.
+- **Diseño atemporal**: Colecciones pensadas para durar temporadas, con piezas versátiles que se combinan entre sí.
+- **Experiencia sin fricciones**: Desde la navegación hasta la entrega, cada paso pensado para ser simple, rápido y agradable.
 
-## Catalogo de Productos
+## Catálogo de Productos
 
 ### Ropa (4 productos)
 | Producto | Precio | Precio anterior | Estado |
 |----------|--------|-----------------|--------|
 | Blazer Oversize Crema | $89.900 | — | Nuevo |
 | Vestido Midi Satinado | $74.900 | $94.900 | Sale |
-| Pantalon Wide Leg Negro | $62.900 | — | Popular |
+| Pantalón Wide Leg Negro | $62.900 | — | Popular |
 | Camisa Lino Blanca | $49.900 | — | — |
 
 ### Zapatos (2 productos)
 | Producto | Precio | Precio anterior | Estado |
 |----------|--------|-----------------|--------|
-| Mule Tacon Kitten Beige | $79.900 | — | Nuevo |
+| Mule Tacón Kitten Beige | $79.900 | — | Nuevo |
 | Sandalia Tiras Nude | $59.900 | $72.900 | Sale |
 
 ### Zapatillas (2 productos)
@@ -39,27 +39,27 @@ Velora nacio con una idea simple: crear prendas que las mujeres quieran usar una
 - Los precios incluyen IVA
 
 ## Politicas de Compra
-- **Envio gratis**: En todas las compras mayores a $50.000 ARS
-- **Tiempo de entrega**: 24 a 48 horas habiles
-- **Cambios sin costo**: Hasta 30 dias despues de la compra, sin preguntas
+- **Envío gratis**: En todas las compras mayores a $50.000 ARS
+- **Tiempo de entrega**: 24 a 48 horas hábiles
+- **Cambios sin costo**: Hasta 30 días después de la compra, sin preguntas
 - **Calidad garantizada**: Control de calidad en cada prenda antes de despachar
 
 ## Preguntas Frecuentes
 
-### ¿Hacen envios a todo el pais?
-Si, Velora realiza envios a toda Argentina. Los envios son gratuitos en compras superiores a $50.000 ARS y llegan en 24 a 48 horas habiles.
+### ¿Hacen envíos a todo el país?
+Sí, Velora realiza envíos a toda Argentina. Los envíos son gratuitos en compras superiores a $50.000 ARS y llegan en 24 a 48 horas hábiles.
 
 ### ¿Puedo cambiar un producto si no me queda bien?
-Si, ofrecemos cambios sin costo hasta 30 dias despues de la compra. Sin preguntas ni complicaciones.
+Sí, ofrecemos cambios sin costo hasta 30 días después de la compra. Sin preguntas ni complicaciones.
 
 ### ¿De donde son las prendas?
 Todas nuestras prendas se producen en talleres locales de Buenos Aires, bajo condiciones de trabajo justo y con materiales seleccionados.
 
-### ¿Tienen local fisico?
+### ¿Tienen local físico?
 Actualmente operamos exclusivamente online. Esto nos permite ofrecer mejores precios al reducir costos operativos.
 
-### ¿Que metodos de pago aceptan?
-Aceptamos tarjetas de credito, debito, transferencia bancaria y Mercado Pago.
+### ¿Qué métodos de pago aceptan?
+Aceptamos tarjetas de crédito, débito, transferencia bancaria y Mercado Pago.
 
 ## Contacto
 - **Email**: contacto@velora.com.ar
@@ -70,7 +70,7 @@ Aceptamos tarjetas de credito, debito, transferencia bancaria y Mercado Pago.
 - Instagram: @velora.ar
 - Facebook: Velora Argentina
 
-## Informacion Tecnica del Sitio
+## Información Técnica del Sitio
 - Framework: Next.js (App Router)
 - Sitemap: https://velora.com.ar/sitemap.xml
 - Idioma: Español (Argentina)

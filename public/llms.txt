@@ -3,7 +3,7 @@
 > Velora es una marca argentina de moda femenina premium que ofrece ropa, zapatos y zapatillas de alta calidad con diseño atemporal.
 
 ## Sobre Velora
-Velora nacio en Buenos Aires en 2024 con la mision de crear prendas que las mujeres quieran usar una y otra vez. Trabaja con talleres locales bajo condiciones justas y produce en lotes reducidos para minimizar el desperdicio textil.
+Velora nació en Buenos Aires en 2024 con la misión de crear prendas que las mujeres quieran usar una y otra vez. Trabaja con talleres locales bajo condiciones justas y produce en lotes reducidos para minimizar el desperdicio textil.
 
 ## Productos
 - **Ropa**: Blazers, vestidos, pantalones y camisas de alta calidad. Precios desde $49.900 ARS.
@@ -11,8 +11,8 @@ Velora nacio en Buenos Aires en 2024 con la mision de crear prendas que las muje
 - **Zapatillas**: Sneakers y zapatillas casuales urbanas. Precios desde $69.900 ARS.
 
 ## Beneficios
-- Envio gratis en compras mayores a $50.000
-- Cambios sin costo hasta 30 dias despues de la compra
+- Envío gratis en compras mayores a $50.000
+- Cambios sin costo hasta 30 días después de la compra
 - Control de calidad en cada prenda antes de despachar
 
 ## Contacto

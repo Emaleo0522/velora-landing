@@ -20,7 +20,7 @@ export function Testimonials() {
             Lo que dicen nuestras clientas
           </h2>
           <p className="text-base text-[--color-text-secondary] max-w-md mx-auto">
-            Mas de 10.000 clientas ya eligieron Velora. Estas son sus historias.
+            Más de 10.000 clientas ya eligieron Velora. Estas son sus historias.
           </p>
         </div>
 

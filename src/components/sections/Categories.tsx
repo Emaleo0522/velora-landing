@@ -18,10 +18,10 @@ export function Categories() {
             id="categories-heading"
             className="font-playfair text-4xl sm:text-5xl font-bold text-[--color-text-primary] mb-4"
           >
-            Nuestras categorias
+            Nuestras categorías
           </h2>
           <p className="text-base text-[--color-text-secondary] max-w-lg mx-auto">
-            Encuentra lo que buscas en nuestra seleccion curada de moda femenina.
+            Encuentra lo que buscas en nuestra selección curada de moda femenina.
           </p>
         </div>
 

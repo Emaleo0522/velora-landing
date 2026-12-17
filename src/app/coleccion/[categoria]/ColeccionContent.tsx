@@ -12,17 +12,17 @@ const CATEGORY_META: Record<ValidCategory, { title: string; description: string 
   ropa: {
     title: 'Ropa',
     description:
-      'Prendas esenciales y atemporales para cada ocasion. Blazers, vestidos, pantalones y camisas de alta calidad.',
+      'Prendas esenciales y atemporales para cada ocasión. Blazers, vestidos, pantalones y camisas de alta calidad.',
   },
   zapatos: {
     title: 'Zapatos',
     description:
-      'Calzado de diseño con materiales de primera calidad. Mules, sandalias y mas para completar tu look.',
+      'Calzado de diseño con materiales de primera calidad. Mules, sandalias y más para completar tu look.',
   },
   zapatillas: {
     title: 'Zapatillas',
     description:
-      'Estilo casual y urbano para el dia a dia. Sneakers y zapatillas que combinan comodidad con diseño.',
+      'Estilo casual y urbano para el día a día. Sneakers y zapatillas que combinan comodidad con diseño.',
   },
 };
 
@@ -33,16 +33,16 @@ export function ColeccionContent({ categoria }: { categoria: string }) {
       <section className="section-padding bg-white">
         <div className="container-max text-center">
           <h1 className="font-playfair text-4xl font-bold text-[--color-text-primary] mb-4">
-            Categoria no encontrada
+            Categoría no encontrada
           </h1>
           <p className="text-[--color-text-secondary] mb-8">
-            La categoria que buscas no existe. Explora nuestras colecciones disponibles.
+            La categoría que buscas no existe. Explora nuestras colecciones disponibles.
           </p>
           <Link
             href="/#categorias"
             className="inline-flex items-center gap-2 bg-[--color-accent] hover:bg-[--color-accent-hover] text-white px-6 py-3 rounded-lg text-sm font-semibold transition-colors duration-200"
           >
-            Ver categorias
+            Ver categorías
           </Link>
         </div>
       </section>
@@ -67,7 +67,7 @@ export function ColeccionContent({ categoria }: { categoria: string }) {
             </Link>
             <ChevronRight size={12} aria-hidden="true" />
             <Link href="/#categorias" className="hover:text-[--color-text-primary] transition-colors duration-200">
-              Categorias
+              Categorías
             </Link>
             <ChevronRight size={12} aria-hidden="true" />
             <span className="text-[--color-text-primary] font-medium">{meta.title}</span>
@@ -102,7 +102,7 @@ export function ColeccionContent({ categoria }: { categoria: string }) {
           ) : (
             <div className="text-center py-16">
               <p className="text-[--color-text-secondary]">
-                No hay productos disponibles en esta categoria por el momento.
+                No hay productos disponibles en esta categoría por el momento.
               </p>
             </div>
           )}
@@ -111,7 +111,7 @@ export function ColeccionContent({ categoria }: { categoria: string }) {
           {otherCategories.length > 0 && (
             <div className="mt-16 pt-12 border-t border-[--color-border]">
               <h2 className="font-playfair text-2xl font-bold text-[--color-text-primary] mb-6">
-                Otras categorias
+                Otras categorías
               </h2>
               <div className="flex flex-wrap gap-3">
                 {otherCategories.map((cat) => (

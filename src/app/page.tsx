@@ -11,10 +11,10 @@ export default function Home() {
           mainEntity: [
             {
               '@type': 'Question',
-              name: '¿Hacen envios a todo el pais?',
+              name: '¿Hacen envíos a todo el país?',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'Si, Velora realiza envios a toda Argentina. Los envios son gratuitos en compras superiores a $50.000 ARS y llegan en 24 a 48 horas habiles.',
+                text: 'Sí, Velora realiza envíos a toda Argentina. Los envíos son gratuitos en compras superiores a $50.000 ARS y llegan en 24 a 48 horas hábiles.',
               },
             },
             {
@@ -22,7 +22,7 @@ export default function Home() {
               name: '¿Puedo cambiar un producto si no me queda bien?',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'Si, ofrecemos cambios sin costo hasta 30 dias despues de la compra. Sin preguntas ni complicaciones.',
+                text: 'Sí, ofrecemos cambios sin costo hasta 30 días después de la compra. Sin preguntas ni complicaciones.',
               },
             },
             {
@@ -35,7 +35,7 @@ export default function Home() {
             },
             {
               '@type': 'Question',
-              name: '¿Tienen local fisico?',
+              name: '¿Tienen local físico?',
               acceptedAnswer: {
                 '@type': 'Answer',
                 text: 'Actualmente operamos exclusivamente online. Esto nos permite ofrecer mejores precios al reducir costos operativos.',
@@ -43,10 +43,10 @@ export default function Home() {
             },
             {
               '@type': 'Question',
-              name: '¿Que metodos de pago aceptan?',
+              name: '¿Qué métodos de pago aceptan?',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'Aceptamos tarjetas de credito, debito, transferencia bancaria y Mercado Pago.',
+                text: 'Aceptamos tarjetas de crédito, débito, transferencia bancaria y Mercado Pago.',
               },
             },
           ],

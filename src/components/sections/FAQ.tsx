@@ -4,14 +4,14 @@ import { useState } from 'react';
 
 const FAQ_ITEMS = [
   {
-    question: '¿Hacen envios a todo el pais?',
+    question: '¿Hacen envíos a todo el país?',
     answer:
-      'Si, Velora realiza envios a toda Argentina. Los envios son gratuitos en compras superiores a $50.000 ARS y llegan en 24 a 48 horas habiles.',
+      'Sí, Velora realiza envíos a toda Argentina. Los envíos son gratuitos en compras superiores a $50.000 ARS y llegan en 24 a 48 horas hábiles.',
   },
   {
     question: '¿Puedo cambiar un producto si no me queda bien?',
     answer:
-      'Si, ofrecemos cambios sin costo hasta 30 dias despues de la compra. Sin preguntas ni complicaciones.',
+      'Sí, ofrecemos cambios sin costo hasta 30 días después de la compra. Sin preguntas ni complicaciones.',
   },
   {
     question: '¿De donde son las prendas?',
@@ -19,14 +19,14 @@ const FAQ_ITEMS = [
       'Todas nuestras prendas se producen en talleres locales de Buenos Aires, bajo condiciones de trabajo justo y con materiales seleccionados.',
   },
   {
-    question: '¿Tienen local fisico?',
+    question: '¿Tienen local físico?',
     answer:
       'Actualmente operamos exclusivamente online. Esto nos permite ofrecer mejores precios al reducir costos operativos.',
   },
   {
-    question: '¿Que metodos de pago aceptan?',
+    question: '¿Qué métodos de pago aceptan?',
     answer:
-      'Aceptamos tarjetas de credito, debito, transferencia bancaria y Mercado Pago.',
+      'Aceptamos tarjetas de crédito, débito, transferencia bancaria y Mercado Pago.',
   },
 ];
 
@@ -103,7 +103,7 @@ export function FAQ() {
             Todo lo que necesitas saber
           </h2>
           <p className="text-base text-[--color-text-secondary] max-w-md mx-auto">
-            Encontra respuestas a las consultas mas comunes sobre Velora.
+            Encontrá respuestas a las consultas más comunes sobre Velora.
           </p>
         </div>
 

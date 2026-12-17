@@ -8,16 +8,16 @@ const baseUrl = process.env.NEXT_PUBLIC_URL || 'https://velora.com.ar';
 export const metadata: Metadata = {
   title: 'Sobre Nosotras',
   description:
-    'Conoce la historia detras de Velora: moda femenina premium nacida en Buenos Aires en 2024. Prendas atemporales, produccion responsable y comercio justo.',
+    'Conoce la historia detrás de Velora: moda femenina premium nacida en Buenos Aires en 2024. Prendas atemporales, producción responsable y comercio justo.',
   openGraph: {
     title: 'Sobre Nosotras | Velora',
     description:
-      'Moda femenina premium nacida en Buenos Aires. Produccion responsable, diseño atemporal y comercio justo.',
+      'Moda femenina premium nacida en Buenos Aires. Producción responsable, diseño atemporal y comercio justo.',
     url: `${baseUrl}/nosotras`,
     type: 'website',
     images: [
       {
-        url: `${baseUrl}/api/og?title=${encodeURIComponent('Sobre Nosotras')}&description=${encodeURIComponent('Moda femenina premium nacida en Buenos Aires. Produccion responsable y comercio justo.')}`,
+        url: `${baseUrl}/api/og?title=${encodeURIComponent('Sobre Nosotras')}&description=${encodeURIComponent('Moda femenina premium nacida en Buenos Aires. Producción responsable y comercio justo.')}`,
         width: 1200,
         height: 630,
         alt: 'Sobre Nosotras — Velora',
@@ -28,9 +28,9 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Sobre Nosotras | Velora',
     description:
-      'Moda femenina premium nacida en Buenos Aires. Produccion responsable, diseño atemporal y comercio justo.',
+      'Moda femenina premium nacida en Buenos Aires. Producción responsable, diseño atemporal y comercio justo.',
     images: [
-      `${baseUrl}/api/og?title=${encodeURIComponent('Sobre Nosotras')}&description=${encodeURIComponent('Moda femenina premium nacida en Buenos Aires. Produccion responsable y comercio justo.')}`,
+      `${baseUrl}/api/og?title=${encodeURIComponent('Sobre Nosotras')}&description=${encodeURIComponent('Moda femenina premium nacida en Buenos Aires. Producción responsable y comercio justo.')}`,
     ],
   },
   alternates: {
@@ -52,15 +52,15 @@ const VALUES = [
     icon: '◈',
   },
   {
-    title: 'Diseno atemporal',
+    title: 'Diseño atemporal',
     description:
-      'No seguimos modas efimeras. Cada coleccion se piensa para durar temporadas, con piezas versatiles que se combinan entre si.',
+      'No seguimos modas efímeras. Cada colección se piensa para durar temporadas, con piezas versátiles que se combinan entre sí.',
     icon: '✦',
   },
   {
     title: 'Experiencia sin fricciones',
     description:
-      'Desde la navegacion hasta la entrega, cada paso esta pensado para que tu experiencia sea simple, rapida y agradable.',
+      'Desde la navegación hasta la entrega, cada paso está pensado para que tu experiencia sea simple, rápida y agradable.',
     icon: '❖',
   },
 ];
@@ -101,15 +101,15 @@ export default function NosotrasPage() {
                 <span className="italic text-[--color-accent]">trasciende.</span>
               </h1>
               <p className="text-lg text-[--color-text-secondary] leading-relaxed mb-4">
-                Velora nacio en Buenos Aires en 2024 con una idea simple: crear
+                Velora nació en Buenos Aires en 2024 con una idea simple: crear
                 prendas que las mujeres quieran usar una y otra vez. No perseguimos
                 tendencias pasajeras — diseñamos piezas atemporales con materiales
                 de primera calidad.
               </p>
               <p className="text-base text-[--color-text-secondary] leading-relaxed">
-                Cada coleccion se desarrolla en colaboracion con talleres locales,
-                priorizando la produccion responsable y el comercio justo. Creemos
-                que la moda puede ser bella, accesible y etica al mismo tiempo.
+                Cada colección se desarrolla en colaboración con talleres locales,
+                priorizando la producción responsable y el comercio justo. Creemos
+                que la moda puede ser bella, accesible y ética al mismo tiempo.
               </p>
             </div>
 
@@ -138,7 +138,7 @@ export default function NosotrasPage() {
               Nuestros valores
             </h2>
             <p className="text-base text-[--color-text-secondary] max-w-lg mx-auto">
-              Cada decision en Velora se guia por estos principios.
+              Cada decisión en Velora se guía por estos principios.
             </p>
           </div>
 
@@ -167,7 +167,7 @@ export default function NosotrasPage() {
       <section className="section-padding bg-[#1A1A2E] text-white">
         <div className="container-max text-center max-w-3xl">
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[--color-accent] mb-4">
-            Nuestra vision
+            Nuestra visión
           </p>
           <h2 className="font-playfair text-3xl sm:text-4xl font-bold mb-8 leading-snug">
             Que cada mujer pueda vestir con confianza, sin renunciar a la calidad
@@ -183,7 +183,7 @@ export default function NosotrasPage() {
             href="/#productos"
             className="inline-flex items-center gap-2 bg-[--color-accent] hover:bg-[--color-accent-hover] text-white px-8 py-4 rounded-lg text-sm font-semibold tracking-wide transition-all duration-300"
           >
-            Explorar la coleccion
+            Explorar la colección
           </Link>
         </div>
       </section>
