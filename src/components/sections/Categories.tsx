@@ -12,7 +12,7 @@ export function Categories() {
         {/* Section header */}
         <div className="text-center mb-12">
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[--color-accent] mb-3">
-            Explora
+            Explorá
           </p>
           <h2
             id="categories-heading"
@@ -21,7 +21,7 @@ export function Categories() {
             Nuestras categorías
           </h2>
           <p className="text-base text-[--color-text-secondary] max-w-lg mx-auto">
-            Encuentra lo que buscas en nuestra selección curada de moda femenina.
+            Encontrá lo que buscás en nuestra selección curada de moda femenina.
           </p>
         </div>
 

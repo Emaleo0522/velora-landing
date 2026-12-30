@@ -12,7 +12,7 @@ export function Features() {
         {/* Section header */}
         <div className="text-center mb-12">
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[--color-accent] mb-3">
-            Por que elegirnos
+            Por qué elegirnos
           </p>
           <h2
             id="features-heading"

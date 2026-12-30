@@ -129,7 +129,6 @@ export default function RootLayout({
               'Marca argentina de moda femenina premium. Ropa, zapatos y zapatillas de alta calidad con diseño atemporal.',
             contactPoint: {
               '@type': 'ContactPoint',
-              telephone: '+54-9-11-5567-8900',
               contactType: 'customer service',
               availableLanguage: 'Spanish',
             },
@@ -153,7 +152,7 @@ export default function RootLayout({
             review: [
               {
                 '@type': 'Review',
-                author: { '@type': 'Person', name: 'Sofia Ramirez' },
+                author: { '@type': 'Person', name: 'Sofía Ramírez' },
                 reviewRating: {
                   '@type': 'Rating',
                   ratingValue: '5',

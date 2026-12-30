@@ -25,7 +25,7 @@ export function NewsletterForm() {
       const data = await res.json();
 
       if (!res.ok) {
-        setErrorMessage(data.error ?? 'Algo salió mal. Intenta de nuevo.');
+        setErrorMessage(data.error ?? 'Algo salió mal. Intentá de nuevo.');
         setState('error');
         return;
       }
@@ -33,7 +33,7 @@ export function NewsletterForm() {
       setState('success');
       setEmail('');
     } catch {
-      setErrorMessage('No se pudo conectar. Intenta más tarde.');
+      setErrorMessage('No se pudo conectar. Intentá más tarde.');
       setState('error');
     }
   }

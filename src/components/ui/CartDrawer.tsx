@@ -105,7 +105,7 @@ export function CartDrawer() {
                   Tu carrito está vacío
                 </p>
                 <p className="text-sm text-[--color-text-secondary]">
-                  Explora nuestra colección y agrega tus favoritos.
+                  Explorá nuestra colección y agregá tus favoritos.
                 </p>
               </div>
               <button

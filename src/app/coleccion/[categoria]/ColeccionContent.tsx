@@ -36,7 +36,7 @@ export function ColeccionContent({ categoria }: { categoria: string }) {
             Categoría no encontrada
           </h1>
           <p className="text-[--color-text-secondary] mb-8">
-            La categoría que buscas no existe. Explora nuestras colecciones disponibles.
+            La categoría que buscás no existe. Explorá nuestras colecciones disponibles.
           </p>
           <Link
             href="/#categorias"

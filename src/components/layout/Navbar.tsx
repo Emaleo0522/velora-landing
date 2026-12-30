@@ -107,7 +107,7 @@ export function Navbar() {
           <button
             className="flex items-center justify-center w-11 h-11 rounded-lg text-text-primary hover:bg-surface transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             onClick={() => setIsMenuOpen((prev) => !prev)}
-            aria-label={isMenuOpen ? 'Cerrar menu' : 'Abrir menu'}
+            aria-label={isMenuOpen ? 'Cerrar menú' : 'Abrir menú'}
             aria-expanded={isMenuOpen}
             aria-controls="mobile-menu"
           >

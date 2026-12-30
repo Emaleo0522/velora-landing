@@ -117,16 +117,6 @@ export function Footer() {
                   contacto@velora.com.ar
                 </a>
               </li>
-              <li>
-                <a
-                  href="https://wa.me/5491155678900"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-white transition-colors duration-200 focus-visible:outline-none focus-visible:underline"
-                >
-                  WhatsApp: +54 9 11 5567-8900
-                </a>
-              </li>
               <li className="text-gray-500">Lunes a Viernes, 9 a 18 hs.</li>
             </ul>
           </div>

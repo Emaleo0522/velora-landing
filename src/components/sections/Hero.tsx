@@ -28,7 +28,7 @@ export function Hero() {
 
             {/* Tagline */}
             <p className="text-xl sm:text-2xl font-light text-[--color-text-secondary] italic tracking-wide">
-              Viste quién eres.
+              Vestí quién sos.
             </p>
 
             {/* Body copy */}

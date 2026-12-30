@@ -14,7 +14,7 @@ const FAQ_ITEMS = [
       'Sí, ofrecemos cambios sin costo hasta 30 días después de la compra. Sin preguntas ni complicaciones.',
   },
   {
-    question: '¿De donde son las prendas?',
+    question: '¿De dónde son las prendas?',
     answer:
       'Todas nuestras prendas se producen en talleres locales de Buenos Aires, bajo condiciones de trabajo justo y con materiales seleccionados.',
   },
@@ -100,7 +100,7 @@ export function FAQ() {
             id="faq-heading"
             className="font-playfair text-4xl sm:text-5xl font-bold text-[--color-text-primary] mb-4"
           >
-            Todo lo que necesitas saber
+            Todo lo que necesitás saber
           </h2>
           <p className="text-base text-[--color-text-secondary] max-w-md mx-auto">
             Encontrá respuestas a las consultas más comunes sobre Velora.

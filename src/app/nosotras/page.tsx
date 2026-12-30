@@ -8,7 +8,7 @@ const baseUrl = process.env.NEXT_PUBLIC_URL || 'https://velora.com.ar';
 export const metadata: Metadata = {
   title: 'Sobre Nosotras',
   description:
-    'Conoce la historia detrás de Velora: moda femenina premium nacida en Buenos Aires en 2024. Prendas atemporales, producción responsable y comercio justo.',
+    'Conocé la historia detrás de Velora: moda femenina premium nacida en Buenos Aires en 2024. Prendas atemporales, producción responsable y comercio justo.',
   openGraph: {
     title: 'Sobre Nosotras | Velora',
     description:

@@ -27,7 +27,7 @@ export default function Home() {
             },
             {
               '@type': 'Question',
-              name: '¿De donde son las prendas?',
+              name: '¿De dónde son las prendas?',
               acceptedAnswer: {
                 '@type': 'Answer',
                 text: 'Todas nuestras prendas se producen en talleres locales de Buenos Aires, bajo condiciones de trabajo justo y con materiales seleccionados.',

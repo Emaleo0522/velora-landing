@@ -52,7 +52,7 @@ Sí, Velora realiza envíos a toda Argentina. Los envíos son gratuitos en compr
 ### ¿Puedo cambiar un producto si no me queda bien?
 Sí, ofrecemos cambios sin costo hasta 30 días después de la compra. Sin preguntas ni complicaciones.
 
-### ¿De donde son las prendas?
+### ¿De dónde son las prendas?
 Todas nuestras prendas se producen en talleres locales de Buenos Aires, bajo condiciones de trabajo justo y con materiales seleccionados.
 
 ### ¿Tienen local físico?
@@ -63,7 +63,6 @@ Aceptamos tarjetas de crédito, débito, transferencia bancaria y Mercado Pago.
 
 ## Contacto
 - **Email**: contacto@velora.com.ar
-- **WhatsApp**: +54 9 11 5567-8900
 - **Ubicacion**: Buenos Aires, Argentina
 
 ## Redes Sociales
