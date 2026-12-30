@@ -2,8 +2,9 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { Metadata } from 'next';
 import { JsonLd } from '@/components/seo/JsonLd';
+import { SITE_URL } from '@/lib/site';
 
-const baseUrl = process.env.NEXT_PUBLIC_URL || 'https://velora.com.ar';
+const baseUrl = SITE_URL;
 
 export const metadata: Metadata = {
   title: 'Sobre Nosotras',

@@ -5,6 +5,7 @@ import { Navbar } from '@/components/layout/Navbar';
 import { Footer } from '@/components/layout/Footer';
 import { CartDrawer } from '@/components/ui/CartDrawer';
 import { JsonLd } from '@/components/seo/JsonLd';
+import { SITE_URL } from '@/lib/site';
 
 const playfairDisplay = Playfair_Display({
   subsets: ['latin'],
@@ -27,7 +28,7 @@ const cormorantGaramond = Cormorant_Garamond({
   display: 'swap',
 });
 
-const baseUrl = process.env.NEXT_PUBLIC_URL || 'https://velora.com.ar';
+const baseUrl = SITE_URL;
 
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
@@ -127,21 +128,11 @@ export default function RootLayout({
             logo: `${baseUrl}/logo/logo-full.svg`,
             description:
               'Marca argentina de moda femenina premium. Ropa, zapatos y zapatillas de alta calidad con diseño atemporal.',
-            contactPoint: {
-              '@type': 'ContactPoint',
-              contactType: 'customer service',
-              availableLanguage: 'Spanish',
-            },
-            email: 'contacto@velora.com.ar',
             address: {
               '@type': 'PostalAddress',
               addressLocality: 'Buenos Aires',
               addressCountry: 'AR',
             },
-            sameAs: [
-              'https://instagram.com/velora.ar',
-              'https://facebook.com/velora.ar',
-            ],
             aggregateRating: {
               '@type': 'AggregateRating',
               ratingValue: '5.0',

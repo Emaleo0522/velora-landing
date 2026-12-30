@@ -61,16 +61,11 @@ Actualmente operamos exclusivamente online. Esto nos permite ofrecer mejores pre
 ### ¿Qué métodos de pago aceptan?
 Aceptamos tarjetas de crédito, débito, transferencia bancaria y Mercado Pago.
 
-## Contacto
-- **Email**: contacto@velora.com.ar
-- **Ubicacion**: Buenos Aires, Argentina
-
-## Redes Sociales
-- Instagram: @velora.ar
-- Facebook: Velora Argentina
+## Ubicación
+- Buenos Aires, Argentina
 
 ## Información Técnica del Sitio
 - Framework: Next.js (App Router)
-- Sitemap: https://velora.com.ar/sitemap.xml
+- Sitemap: https://velora-landing-five.vercel.app/sitemap.xml
 - Idioma: Español (Argentina)
 - Moneda: ARS (Peso Argentino)

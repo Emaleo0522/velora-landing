@@ -95,8 +95,6 @@ export async function GET(request: NextRequest) {
             color: '#9B8FFF',
           }}
         >
-          <span>velora.com.ar</span>
-          <span style={{ color: '#D4D4D8' }}>|</span>
           <span>Moda Femenina Premium</span>
         </div>
       </div>

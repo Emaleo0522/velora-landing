@@ -3,8 +3,9 @@ import { notFound } from 'next/navigation';
 import { products } from '@/lib/data';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { ColeccionContent } from './ColeccionContent';
+import { SITE_URL } from '@/lib/site';
 
-const baseUrl = process.env.NEXT_PUBLIC_URL || 'https://velora.com.ar';
+const baseUrl = SITE_URL;
 
 const VALID_CATEGORIES = ['ropa', 'zapatos', 'zapatillas'] as const;
 type ValidCategory = (typeof VALID_CATEGORIES)[number];

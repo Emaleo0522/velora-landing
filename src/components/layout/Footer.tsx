@@ -103,21 +103,14 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Column 4 — Contacto */}
+          {/* Column 4 — Atención */}
           <div className="space-y-4">
             <h3 className="text-sm font-semibold uppercase tracking-widest text-gray-300">
-              Contacto
+              Atención
             </h3>
             <ul className="space-y-2.5 text-sm text-gray-400" role="list">
-              <li>
-                <a
-                  href="mailto:contacto@velora.com.ar"
-                  className="hover:text-white transition-colors duration-200 focus-visible:outline-none focus-visible:underline"
-                >
-                  contacto@velora.com.ar
-                </a>
-              </li>
-              <li className="text-gray-500">Lunes a Viernes, 9 a 18 hs.</li>
+              <li>Buenos Aires, Argentina</li>
+              <li>Lunes a viernes, 9 a 18 hs.</li>
             </ul>
           </div>
         </div>
